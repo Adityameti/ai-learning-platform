@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings==2.1.0
+sqlalchemy
+reportlab

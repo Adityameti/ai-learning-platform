@@ -1,0 +1,10 @@
+services:
+  api:
+    build: ../backend
+    ports: ["8000:8000"]
+    environment:
+      - DATABASE_URL=sqlite:///./dev.db
+      - JWT_SECRET=dev_secret
+  frontend:
+    build: ../frontend
+    ports: ["5173:5173"]
